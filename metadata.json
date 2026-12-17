@@ -1,0 +1,6 @@
+{
+  "name": "PODA AI CHAT",
+  "description": "Minimal stranger chat platform with matchmaking, AI moderation, friends, and private messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
